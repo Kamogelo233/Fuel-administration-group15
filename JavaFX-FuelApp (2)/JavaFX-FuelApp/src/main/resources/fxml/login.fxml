@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.text.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml" fx:controller="app.controllers.LoginController" style="-fx-background-color: linear-gradient(to bottom, #1f4037, #99f2c8);">
+
+  <center>
+    <VBox spacing="15" alignment="CENTER" style="-fx-background-color: white; -fx-padding: 30; -fx-background-radius: 12; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 10, 0, 0, 4);">
+
+      <!-- Title -->
+      <Text text="FuelApp Login" style="-fx-fill: #2c3e50; -fx-font-size: 24px; -fx-font-weight: bold;"/>
+
+      <!-- Username -->
+      <TextField fx:id="txtUsername" promptText="Username"
+                 style="-fx-pref-width: 250; -fx-background-radius: 5; -fx-border-color: #2c3e50; -fx-border-radius: 5;"/>
+
+      <!-- Password -->
+      <PasswordField fx:id="txtPassword" promptText="Password"
+                     style="-fx-pref-width: 250; -fx-background-radius: 5; -fx-border-color: #2c3e50; -fx-border-radius: 5;"/>
+
+      <!-- Login Button -->
+      <Button text="Login" onAction="#onLogin"
+              style="-fx-background-color: #27ae60; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 8; -fx-pref-width: 250;"/>
+
+      <!-- Links -->
+      <HBox spacing="15" alignment="CENTER">
+        <Hyperlink fx:id="linkRegister" text="Register" onAction="#onRegister" style="-fx-text-fill: #2980b9;"/>
+        <Hyperlink fx:id="linkForgot" text="Forgot Password?" onAction="#onForgot" style="-fx-text-fill: #e67e22;"/>
+      </HBox>
+
+      <!-- Message -->
+      <Text fx:id="txtMessage" style="-fx-fill: red; -fx-font-size: 14px;"/>
+    </VBox>
+  </center>
+</BorderPane>

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.text.*?>
+<?import javafx.geometry.Insets?>
+
+<ScrollPane xmlns:fx="http://javafx.com/fxml" fx:controller="app.controllers.RegisterController"
+            style="-fx-background: linear-gradient(to bottom, #283e51, #485563);">
+
+  <content>
+    <VBox spacing="12" alignment="CENTER"
+          style="-fx-background-color: white; -fx-padding: 25; -fx-background-radius: 10; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 8, 0, 0, 2);">
+      <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+      </padding>
+
+      <!-- Title -->
+      <Text text="Registration" style="-fx-fill: #2c3e50; -fx-font-size: 24px; -fx-font-weight: bold;"/>
+
+      <!-- First & Last Name -->
+      <HBox spacing="10" alignment="CENTER">
+        <TextField fx:id="firstName" promptText="First name"
+                   style="-fx-pref-width: 180; -fx-background-radius: 5; -fx-border-color: #34495e; -fx-border-radius: 5;"/>
+        <TextField fx:id="lastName" promptText="Last name"
+                   style="-fx-pref-width: 180; -fx-background-radius: 5; -fx-border-color: #34495e; -fx-border-radius: 5;"/>
+      </HBox>
+
+      <!-- Email -->
+      <TextField fx:id="email" promptText="Email"
+                 style="-fx-pref-width: 370; -fx-background-radius: 5; -fx-border-color: #34495e; -fx-border-radius: 5;"/>
+
+      <!-- ID Number -->
+      <TextField fx:id="idNumber" promptText="ID number"
+                 style="-fx-pref-width: 370; -fx-background-radius: 5; -fx-border-color: #34495e; -fx-border-radius: 5;"/>
+
+      <!-- Username -->
+      <TextField fx:id="username" promptText="Choose username"
+                 style="-fx-pref-width: 370; -fx-background-radius: 5; -fx-border-color: #34495e; -fx-border-radius: 5;"/>
+
+      <!-- Password -->
+      <PasswordField fx:id="password" promptText="Password"
+                     style="-fx-pref-width: 370; -fx-background-radius: 5; -fx-border-color: #34495e; -fx-border-radius: 5;"/>
+
+      <!-- Confirm Password -->
+      <PasswordField fx:id="passwordConfirm" promptText="Confirm password"
+                     style="-fx-pref-width: 370; -fx-background-radius: 5; -fx-border-color: #34495e; -fx-border-radius: 5;"/>
+
+      <!-- Car Details -->
+      <HBox spacing="10" alignment="CENTER">
+        <VBox spacing="5">
+          <Label text="Car Make" style="-fx-font-weight: bold;"/>
+          <ComboBox fx:id="cbCarMake" prefWidth="180" style="-fx-background-radius: 5;"/>
+        </VBox>
+        <VBox spacing="5">
+          <Label text="Car Model" style="-fx-font-weight: bold;"/>
+          <ComboBox fx:id="cbCarModel" prefWidth="180" style="-fx-background-radius: 5;"/>
+        </VBox>
+      </HBox>
+
+      <!-- Car Registration -->
+      <TextField fx:id="carReg" promptText="Car registration"
+                 style="-fx-pref-width: 370; -fx-background-radius: 5; -fx-border-color: #34495e; -fx-border-radius: 5;"/>
+
+      <!-- Buttons -->
+      <Button text="Submit" onAction="#onSubmit"
+              style="-fx-background-color: #27ae60; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 8; -fx-pref-width: 370;"/>
+      <Button text="Back" onAction="#onBack"
+              style="-fx-background-color: #c0392b; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 8; -fx-pref-width: 370;"/>
+
+      <!-- Message -->
+      <Text fx:id="txtMessage" style="-fx-fill: red; -fx-font-size: 14px;"/>
+    </VBox>
+  </content>
+</ScrollPane>
